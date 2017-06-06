@@ -3,7 +3,8 @@ Welcome to the LogMonitor wiki!
 Note: You may have to run the application with admin privileges to monitor the files in the AppData Folder. 
  
 **Intro**
-LogMonitor is Currently used to monitor few OBS Studio statuses by monitoring its logs. The application provides a notification popup whenever certain actions are performed like Start Recording or Start Streaming. OBS does not give any onscreen indication when you are playing game. Using this app one can at least get a basic notification whenever OBS performs certain actions. 
+Many Streamers 
+LogMonitor is currently used to monitor few OBS Studio statuses by monitoring its logs. The application provides a notification popup whenever certain actions are performed like Start Recording or Start Streaming. OBS does not give any onscreen indication when you are playing game. Using this app one can at least get a basic notification whenever OBS performs certain actions. 
 Note: Currently notifications are only visible when you are playing a game in Borderless Window mode. 
 
 **Usage**
