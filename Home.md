@@ -14,12 +14,19 @@ First Run:
 
 Currently supported notifications. 
 Recording Start
+
 Recording Stop
+
 Replay Buffer Start
+
 Replay Buffer Stop
+
 Streaming Start
+
 Streaming Stop
+
 Wrote replay buffer
+
 
 
 
